@@ -1,0 +1,17 @@
+[
+  {"id": "rag_survey", "title": "Retrieval-Augmented Generation for Large Language Models: A Survey",
+   "category": "Research paper (two columns, tables)", "file": "../data/RAG RESEARCH PAPER.pdf",
+   "source": "https://arxiv.org/abs/2312.10997"},
+  {"id": "tracemonkey_paper", "title": "Trace-based Just-in-Time Type Specialization for Dynamic Languages (PLDI 2009)",
+   "category": "Research paper (two columns, tables)", "file": "documents/tracemonkey_paper.pdf",
+   "source": "https://raw.githubusercontent.com/mozilla/pdf.js/master/web/compressed.tracemonkey-pldi-09.pdf"},
+  {"id": "f1_financial_regulations", "title": "FIA Formula 1 Power Unit Financial Regulations, Issue 1 (16 August 2022)",
+   "category": "Long manual / regulations (deep headings)", "file": "documents/f1_financial_regulations.pdf",
+   "source": "https://raw.githubusercontent.com/openai/openai-cookbook/main/examples/data/fia_f1_power_unit_financial_regulations_issue_1_-_2022-08-16.pdf"},
+  {"id": "uber_10q_q1_2022", "title": "Uber Technologies Form 10-Q, quarter ended 31 March 2022",
+   "category": "Table-heavy financial report", "file": "documents/uber_10q_q1_2022.pdf",
+   "source": "https://raw.githubusercontent.com/run-llama/llama_index/main/docs/examples/data/10q/uber_10q_march_2022.pdf"},
+  {"id": "climate_change_notes", "title": "Understanding Climate Change",
+   "category": "Loosely structured prose", "file": "documents/climate_change_notes.pdf",
+   "source": "https://raw.githubusercontent.com/NirDiamant/RAG_Techniques/main/data/Understanding_Climate_Change.pdf"}
+]

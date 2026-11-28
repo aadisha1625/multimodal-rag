@@ -1,0 +1,406 @@
+[
+ {
+  "id": "tm-01",
+  "type": "factual",
+  "question": "Why are dynamic languages like JavaScript harder to compile than statically typed ones?",
+  "evidence": [
+   "no concrete type information is available",
+   "generic code that can handle all possible type combinations"
+  ],
+  "pages": [
+   1
+  ],
+  "answer": "No concrete type information is available, so traditional compilers must emit generic code that handles all possible type combinations at runtime."
+ },
+ {
+  "id": "tm-02",
+  "type": "factual",
+  "question": "What speedups did the authors measure for their JavaScript compiler in the abstract?",
+  "evidence": [
+   "speedups of 10x and more"
+  ],
+  "pages": [
+   1
+  ],
+  "answer": "Speedups of 10x and more for certain benchmark programs."
+ },
+ {
+  "id": "tm-03",
+  "type": "factual",
+  "question": "What is a trace in this system?",
+  "evidence": [
+   "We call such a sequence of instructions a trace"
+  ],
+  "pages": [
+   1
+  ],
+  "answer": "A hot (frequently executed) bytecode sequence that the system records and compiles to fast native code."
+ },
+ {
+  "id": "tm-04",
+  "type": "paraphrased",
+  "question": "At what level of granularity does the compiler work, compared with method-based compilers, and why?",
+  "evidence": [
+   "granularity of individual loops",
+   "programs spend most of their time in hot loops"
+  ],
+  "pages": [
+   1
+  ],
+  "answer": "It operates on individual loops rather than methods, because programs are expected to spend most of their time in hot loops."
+ },
+ {
+  "id": "tm-05",
+  "type": "factual",
+  "question": "What does it mean for a hot loop to be type-stable?",
+  "evidence": [
+   "type-stable, meaning that the types of values are invariant"
+  ],
+  "pages": [
+   1
+  ],
+  "answer": "The types of values in the loop are invariant across iterations, e.g. loop counters that start as integers remain integers."
+ },
+ {
+  "id": "tm-06",
+  "type": "factual",
+  "question": "What happens when one of a compiled trace's guards fails?",
+  "evidence": [
+   "If one of the guards fails",
+   "the trace exits"
+  ],
+  "pages": [
+   2,
+   4
+  ],
+  "answer": "The trace exits; if that exit becomes hot, the VM can record a branch trace from it to cover the new path."
+ },
+ {
+  "id": "tm-07",
+  "type": "paraphrased",
+  "question": "What goes wrong with nested loops in a naive tracing VM, and how do the authors solve it?",
+  "evidence": [
+   "unintended tail duplication",
+   "recording nested trace trees"
+  ],
+  "pages": [
+   2
+  ],
+  "answer": "Tracing the outer loop inside the inner loop's tree causes unintended tail duplication that can overflow the code cache; they solve it by recording nested trace trees, where the outer trace calls the inner tree."
+ },
+ {
+  "id": "tm-08",
+  "type": "factual",
+  "question": "What is the name of the tracing VM, and which interpreter is it built on?",
+  "evidence": [
+   "SpiderMonkey",
+   "TraceMonkey"
+  ],
+  "pages": [
+   2
+  ],
+  "answer": "TraceMonkey, built on the SpiderMonkey JavaScript interpreter."
+ },
+ {
+  "id": "tm-09",
+  "type": "factual",
+  "question": "What speedup range does TraceMonkey achieve for traceable programs according to the introduction?",
+  "evidence": [
+   "2x-20x speedup for traceable programs"
+  ],
+  "pages": [
+   2
+  ],
+  "answer": "A 2x to 20x speedup for traceable programs."
+ },
+ {
+  "id": "tm-11",
+  "type": "factual",
+  "question": "After how many crossings does a loop become hot in TraceMonkey?",
+  "evidence": [
+   "currently after 2 crossings"
+  ],
+  "pages": [
+   2
+  ],
+  "answer": "After 2 crossings of the loop back edge."
+ },
+ {
+  "id": "tm-12",
+  "type": "factual",
+  "question": "What is an entry type map?",
+  "evidence": [
+   "entry type map giving the required types for variables"
+  ],
+  "pages": [
+   4
+  ],
+  "answer": "A map giving the required types of variables used on the trace before they are defined; it works much like a function signature, e.g. (x: int, b: boolean)."
+ },
+ {
+  "id": "tm-13",
+  "type": "factual",
+  "question": "In what representation are TraceMonkey traces recorded?",
+  "evidence": [
+   "trace-flavored SSA LIR"
+  ],
+  "pages": [
+   4
+  ],
+  "answer": "Trace-flavored SSA LIR (low-level intermediate representation), where phi nodes appear only at the entry point."
+ },
+ {
+  "id": "tm-14",
+  "type": "factual",
+  "question": "What are guard instructions?",
+  "evidence": [
+   "We call these instructions guard instructions"
+  ],
+  "pages": [
+   4
+  ],
+  "answer": "Conditional exit LIR instructions generated for every control-flow branch, which exit the trace if control flow differs from what was recorded."
+ },
+ {
+  "id": "tm-15",
+  "type": "factual",
+  "question": "How does TraceMonkey represent JavaScript numbers on trace?",
+  "evidence": [
+   "two representations for numbers: integers and doubles"
+  ],
+  "pages": [
+   5
+  ],
+  "answer": "It supports two representations, integers and doubles, using integers as much as possible and switching to doubles when needed."
+ },
+ {
+  "id": "tm-16",
+  "type": "factual",
+  "question": "What is the oracle used for?",
+  "evidence": [
+   "advisory data structure which we call the “oracle”"
+  ],
+  "pages": [
+   5
+  ],
+  "answer": "It records variables observed to sometimes hold non-integer values, and is consulted before speculating that Number values are integers."
+ },
+ {
+  "id": "tm-17",
+  "type": "factual",
+  "question": "How does blacklisting work, and what thresholds are used?",
+  "evidence": [
+   "32 in our implementation",
+   "2 in our implementation",
+   "blacklisted"
+  ],
+  "pages": [
+   6
+  ],
+  "answer": "After a failed trace the VM waits until the point is passed a few more times (32) before retrying; after 2 failures the fragment is blacklisted and never traced again."
+ },
+ {
+  "id": "tm-18",
+  "type": "factual",
+  "question": "How is blacklisting made cheap for small loops?",
+  "evidence": [
+   "patching the bytecode"
+  ],
+  "pages": [
+   6
+  ],
+  "answer": "By patching the bytecode: the loop-header no-op that calls the trace monitor is replaced with a regular no-op."
+ },
+ {
+  "id": "tm-19",
+  "type": "factual",
+  "question": "How is the blacklisting algorithm modified for nested trace trees?",
+  "evidence": [
+   "forgiving"
+  ],
+  "pages": [
+   7
+  ],
+  "answer": "When an outer tree aborts because the inner tree isn't ready, its blacklist counter is later decremented (\"forgiving\" it) once the inner tree finishes a trace, and the backoff is undone."
+ },
+ {
+  "id": "tm-20",
+  "type": "factual",
+  "question": "How many passes over the trace do the optimization filters need?",
+  "evidence": [
+   "two loop passes over the trace"
+  ],
+  "pages": [
+   8
+  ],
+  "answer": "Two loop passes: one forward and one backward."
+ },
+ {
+  "id": "tm-21",
+  "type": "factual",
+  "question": "What kind of register allocator is used?",
+  "evidence": [
+   "simple greedy register allocator"
+  ],
+  "pages": [
+   8
+  ],
+  "answer": "A simple greedy register allocator making a single backward pass, spilling the oldest register-carried value."
+ },
+ {
+  "id": "tm-22",
+  "type": "table",
+  "question": "In the SpiderMonkey tagged value table, what does tag xx1 represent?",
+  "evidence": [
+   "31-bit integer representation"
+  ],
+  "pages": [
+   8
+  ],
+  "answer": "A number stored as a 31-bit integer representation."
+ },
+ {
+  "id": "tm-23",
+  "type": "factual",
+  "question": "What is trace stitching?",
+  "evidence": [
+   "trace stitching"
+  ],
+  "pages": [
+   9
+  ],
+  "answer": "Transitioning from a trace to a branch trace at a side exit without going through the monitor; the exiting trace writes live register values back to its activation record, which the branch trace reuses."
+ },
+ {
+  "id": "tm-25",
+  "type": "factual",
+  "question": "Which benchmark suite was used for the evaluation, and how many programs does it contain?",
+  "evidence": [
+   "SunSpider",
+   "26 short-running"
+  ],
+  "pages": [
+   10
+  ],
+  "answer": "SunSpider, with 26 short-running JavaScript programs (under 250 ms, average 26 ms)."
+ },
+ {
+  "id": "tm-26",
+  "type": "factual",
+  "question": "Which VMs were compared against TraceMonkey in the evaluation?",
+  "evidence": [
+   "SquirrelFish Extreme",
+   "V8"
+  ],
+  "pages": [
+   10,
+   11,
+   13
+  ],
+  "answer": "SpiderMonkey (baseline interpreter), SquirrelFish Extreme (Apple WebKit) and V8 (Google)."
+ },
+ {
+  "id": "tm-27",
+  "type": "factual",
+  "question": "On how many of the SunSpider benchmarks is TraceMonkey the fastest VM?",
+  "evidence": [
+   "fastest VM on 9 of the 26 benchmarks"
+  ],
+  "pages": [
+   10
+  ],
+  "answer": "9 of the 26 benchmarks."
+ },
+ {
+  "id": "tm-28",
+  "type": "table",
+  "question": "How many loops, trees and traces does crypto-aes have, and what speedup does it get?",
+  "evidence": [
+   "crypto-aes 50 72 78 19 0 1.4 1.1 1.6 1.64x"
+  ],
+  "pages": [
+   12
+  ],
+  "answer": "50 loops, 72 trees and 78 traces (19 aborts), with a 1.64x speedup."
+ },
+ {
+  "id": "tm-29",
+  "type": "table",
+  "question": "What speedup does bitops-bitwise-and achieve?",
+  "evidence": [
+   "bitops-bitwise-and 1 1 1 0 0 1.0 1.0 1.0 25.20x"
+  ],
+  "pages": [
+   12
+  ],
+  "answer": "25.20x (1 loop, 1 tree, 1 trace)."
+ },
+ {
+  "id": "tm-30",
+  "type": "table",
+  "question": "How many traces does access-nbody form?",
+  "evidence": [
+   "access-nbody 8 16 18 5 0"
+  ],
+  "pages": [
+   12
+  ],
+  "answer": "18 traces (8 loops, 16 trees, 5 aborts), with a 4.19x speedup."
+ },
+ {
+  "id": "tm-31",
+  "type": "factual",
+  "question": "Why does TraceMonkey get little or no speedup on some benchmarks?",
+  "evidence": [
+   "does not currently trace recursion",
+   "does not currently trace eval"
+  ],
+  "pages": [
+   11
+  ],
+  "answer": "It does not trace recursion, eval and some C-implemented functions, or regular-expression replace callbacks, so those benchmarks run mostly in the interpreter."
+ },
+ {
+  "id": "tm-32",
+  "type": "multi_hop",
+  "question": "How many cycles per bytecode do the interpreter and native traces take, and after how many runs does compiling a trace break even?",
+  "evidence": [
+   "about 35 cycles",
+   "about 9 cycles per bytecode",
+   "break even after running a trace 270 times"
+  ],
+  "pages": [
+   12
+  ],
+  "answer": "About 35 cycles per bytecode in the interpreter versus about 9 on native traces (3.9x); with 6950 cycles to record and compile a bytecode, a trace breaks even after about 270 runs."
+ },
+ {
+  "id": "tm-33",
+  "type": "multi_hop",
+  "question": "Which earlier systems are the closest related work, and how do they differ from TraceMonkey?",
+  "evidence": [
+   "Psyco",
+   "LuaJIT"
+  ],
+  "pages": [
+   12
+  ],
+  "answer": "Rigo's Psyco (Python) does not identify hot loops or inline calls; LuaJIT uses less aggressive type speculation and does not nest traces for nested loops."
+ },
+ {
+  "id": "tm-34",
+  "type": "unanswerable",
+  "question": "How much memory does the TraceMonkey trace cache use on a mobile phone?",
+  "evidence": [],
+  "pages": [],
+  "answer": "Not in the document."
+ },
+ {
+  "id": "tm-35",
+  "type": "unanswerable",
+  "question": "What speedup does TraceMonkey achieve on the Octane benchmark suite?",
+  "evidence": [],
+  "pages": [],
+  "answer": "Not in the document; only SunSpider is evaluated."
+ }
+]

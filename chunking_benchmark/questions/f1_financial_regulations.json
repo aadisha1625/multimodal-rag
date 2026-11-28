@@ -1,0 +1,412 @@
+[
+ {
+  "id": "f1-01",
+  "type": "factual",
+  "question": "When do the Power Unit Financial Regulations come into force?",
+  "evidence": [
+   "come into force on 1 January 2023"
+  ],
+  "pages": [
+   2
+  ],
+  "answer": "On 1 January 2023, for Power Units supplied to F1 teams from 2026 onwards."
+ },
+ {
+  "id": "f1-02",
+  "type": "factual",
+  "question": "What are the three objectives of the Power Unit Financial Regulations?",
+  "evidence": [
+   "long-term competitive balance",
+   "long-term sporting fairness",
+   "long-term financial stability and sustainability"
+  ],
+  "pages": [
+   2
+  ],
+  "answer": "To promote long-term competitive balance and long-term sporting fairness of the Championship in respect of Power Units, and to ensure the long-term financial stability and sustainability of Power Unit Manufacturers."
+ },
+ {
+  "id": "f1-04",
+  "type": "factual",
+  "question": "Who can amend or supplement the regulations?",
+  "evidence": [
+   "FIA World Motor Sport Council"
+  ],
+  "pages": [
+   3,
+   38,
+   44
+  ],
+  "answer": "The FIA World Motor Sport Council, after periodic review by the Cost Cap Administration."
+ },
+ {
+  "id": "f1-05",
+  "type": "factual",
+  "question": "What is the Power Unit Cost Cap for the reporting periods ending in 2023, 2024 and 2025?",
+  "evidence": [
+   "US Dollars 95,000,000, adjusted for Indexation"
+  ],
+  "pages": [
+   4
+  ],
+  "answer": "US$95,000,000, adjusted for indexation."
+ },
+ {
+  "id": "f1-06",
+  "type": "factual",
+  "question": "What is the Power Unit Cost Cap from the 2026 reporting period onwards?",
+  "evidence": [
+   "US Dollars 130,000,000, adjusted for Indexation"
+  ],
+  "pages": [
+   4
+  ],
+  "answer": "US$130,000,000, adjusted for indexation, for 2026 and each later full year reporting period."
+ },
+ {
+  "id": "f1-07",
+  "type": "paraphrased",
+  "question": "When must other group entities be included in a manufacturer's Reporting Group?",
+  "evidence": [
+   "less than 95% of the costs of the Power Unit Activities"
+  ],
+  "pages": [
+   4
+  ],
+  "answer": "When the Power Unit Manufacturer itself has incurred less than 95% of the costs of the Power Unit Activities undertaken by or on its behalf in the period."
+ },
+ {
+  "id": "f1-08",
+  "type": "factual",
+  "question": "Which costs are excluded from Relevant Costs in relation to heritage assets?",
+  "evidence": [
+   "Directly Attributable to Heritage Asset Activities"
+  ],
+  "pages": [
+   5
+  ],
+  "answer": "All costs directly attributable to Heritage Asset Activities, plus any provable portion of Heritage Asset Personnel consideration relating to those activities."
+ },
+ {
+  "id": "f1-09",
+  "type": "factual",
+  "question": "What is the cap on Employee Bonus Costs that can be excluded?",
+  "evidence": [
+   "20% of the Total Fixed Employee Remuneration",
+   "US Dollars 7,500,000"
+  ],
+  "pages": [
+   6
+  ],
+  "answer": "The lower of 20% of Total Fixed Employee Remuneration and US$7,500,000 (adjusted for indexation), plus related employer social security contributions."
+ },
+ {
+  "id": "f1-10",
+  "type": "factual",
+  "question": "Above what share of Total Employee Remuneration are mandatory employer social security contributions excluded?",
+  "evidence": [
+   "exceed 13.8% of the Total Employee Remuneration"
+  ],
+  "pages": [
+   6
+  ],
+  "answer": "The amount by which mandatory contributions exceed 13.8% of Total Employee Remuneration."
+ },
+ {
+  "id": "f1-11",
+  "type": "factual",
+  "question": "Are depreciation and foreign exchange gains or losses included in Relevant Costs?",
+  "evidence": [
+   "depreciation, amortisation, impairment loss",
+   "foreign exchange gains and losses"
+  ],
+  "pages": [
+   6
+  ],
+  "answer": "No; depreciation, amortisation, impairment and revaluation or disposal amounts, and FX gains and losses recognised in profit or loss, are excluded."
+ },
+ {
+  "id": "f1-12",
+  "type": "factual",
+  "question": "What is the maximum exclusion for consideration paid to a Reassigned Employee?",
+  "evidence": [
+   "maximum aggregate amount of US Dollars 3,000,000"
+  ],
+  "pages": [
+   8
+  ],
+  "answer": "A maximum aggregate of US$3,000,000, adjusted for indexation."
+ },
+ {
+  "id": "f1-13",
+  "type": "factual",
+  "question": "At what value must Related Party Transactions be included in Relevant Costs?",
+  "evidence": [
+   "at not less than Fair Value"
+  ],
+  "pages": [
+   8,
+   9
+  ],
+  "answer": "At not less than Fair Value."
+ },
+ {
+  "id": "f1-14",
+  "type": "factual",
+  "question": "When must Research and Development costs for Power Unit Activities be recognised?",
+  "evidence": [
+   "Research and Development for Power Unit Activities must be included in Relevant Costs in the Reporting Period in which they are incurred"
+  ],
+  "pages": [
+   9
+  ],
+  "answer": "In the reporting period in which they are incurred; deferred R&D must be adjusted back into that period."
+ },
+ {
+  "id": "f1-15",
+  "type": "factual",
+  "question": "What downward adjustment is allowed for Eligible External Manufacturing Costs?",
+  "evidence": [
+   "35% of any Eligible External Manufacturing Costs",
+   "US Dollars 20,000,000",
+   "US Dollars 30,000,000"
+  ],
+  "pages": [
+   11,
+   32,
+   33
+  ],
+  "answer": "35% of those costs, capped at US$20m for 2023 to 2025 and US$30m from 2026, adjusted for indexation."
+ },
+ {
+  "id": "f1-16",
+  "type": "factual",
+  "question": "What upward adjustment may a manufacturer choose to make in 2023 and 2024?",
+  "evidence": [
+   "maximum amount of US Dollars 15,000,000"
+  ],
+  "pages": [
+   11
+  ],
+  "answer": "Up to US$15,000,000 (adjusted for indexation), with an equal and opposite downward adjustment in the following period."
+ },
+ {
+  "id": "f1-17",
+  "type": "factual",
+  "question": "What downward adjustments can a New Power Unit Manufacturer make?",
+  "evidence": [
+   "US Dollars 10,000,000, multiplied by the Adjustment Factor",
+   "US Dollars 5,000,000, multiplied by the Adjustment Factor"
+  ],
+  "pages": [
+   12
+  ],
+  "answer": "US$10m times its Adjustment Factor in each of its N-3 and N-2 periods, and US$5m times the Adjustment Factor in its N-1 period, adjusted for indexation."
+ },
+ {
+  "id": "f1-18",
+  "type": "factual",
+  "question": "Who must provide the assessment report submitted with the Full Year Reporting Documentation?",
+  "evidence": [
+   "same Independent Audit Firm that signs the Power Unit Manufacturer’s Audited Annual Financial Statements"
+  ],
+  "pages": [
+   13,
+   48
+  ],
+  "answer": "The same Independent Audit Firm that signs the manufacturer's Audited Annual Financial Statements."
+ },
+ {
+  "id": "f1-19",
+  "type": "factual",
+  "question": "What is the time limit for prosecuting infringements?",
+  "evidence": [
+   "time limitation on the prosecution of infringements by the Cost Cap Administration is five years"
+  ],
+  "pages": [
+   16
+  ],
+  "answer": "Five years."
+ },
+ {
+  "id": "f1-21",
+  "type": "paraphrased",
+  "question": "What conditions must a complaint by one manufacturer about another meet before it is investigated?",
+  "evidence": [
+   "between 1 January and 30 April",
+   "signed by the CEO and CFO of the Complainant Manufacturer"
+  ],
+  "pages": [
+   18
+  ],
+  "answer": "It must identify the manufacturer and the provisions breached, be made in good faith with valid evidence, be submitted between 1 January and 30 April after the period, and be signed by the complainant's CEO and CFO."
+ },
+ {
+  "id": "f1-22",
+  "type": "factual",
+  "question": "For which breaches can the Cost Cap Administration offer an accepted breach agreement?",
+  "evidence": [
+   "Procedural Breach or a Minor Overspend Breach",
+   "accepted breach agreement"
+  ],
+  "pages": [
+   18,
+   29
+  ],
+  "answer": "A Procedural Breach or a Minor Overspend Breach."
+ },
+ {
+  "id": "f1-23",
+  "type": "factual",
+  "question": "What is the difference between a Minor Overspend Breach and a Material Overspend Breach?",
+  "evidence": [
+   "exceed the Power Unit Cost Cap by less than 5%",
+   "exceed the Power Unit Cost Cap by 5% or more"
+  ],
+  "pages": [
+   25
+  ],
+  "answer": "A Minor Overspend is Relevant Costs exceeding the cap by less than 5%; a Material Overspend is exceeding it by 5% or more."
+ },
+ {
+  "id": "f1-24",
+  "type": "factual",
+  "question": "How quickly must a manufacturer explain a Late Submission?",
+  "evidence": [
+   "within 48 hours of receipt of the Late Submission Notice"
+  ],
+  "pages": [
+   24
+  ],
+  "answer": "Within 48 hours of receiving the Late Submission Notice."
+ },
+ {
+  "id": "f1-25",
+  "type": "multi_hop",
+  "question": "What penalty must be imposed for a Material Overspend Breach, and what does a Material Sporting Penalty include?",
+  "evidence": [
+   "Constructors’ Championship points deduction",
+   "limitations on the ability to make future upgrades"
+  ],
+  "pages": [
+   25,
+   26,
+   27
+  ],
+  "answer": "A Constructors' Championship points deduction must be imposed, plus optionally a Financial Penalty or other Material Sporting Penalties such as points deductions, test bench limits and limits on future Power Unit upgrades."
+ },
+ {
+  "id": "f1-26",
+  "type": "factual",
+  "question": "Which factors are treated as aggravating when setting sanctions?",
+  "evidence": [
+   "bad faith, dishonesty, wilful concealment or fraud"
+  ],
+  "pages": [
+   26
+  ],
+  "answer": "Bad faith, dishonesty, wilful concealment or fraud; multiple breaches; prior-period breaches; and failure to cooperate."
+ },
+ {
+  "id": "f1-28",
+  "type": "factual",
+  "question": "What is the Full Year Reporting Deadline?",
+  "evidence": [
+   "19.00 CET on 31 March"
+  ],
+  "pages": [
+   39
+  ],
+  "answer": "19:00 CET on 31 March (or the next business day) for the period ending the previous 31 December."
+ },
+ {
+  "id": "f1-29",
+  "type": "factual",
+  "question": "What is the Interim Reporting Deadline?",
+  "evidence": [
+   "19.00 CET on 30 June"
+  ],
+  "pages": [
+   42
+  ],
+  "answer": "19:00 CET on 30 June for the interim period ending 30 April of the same year."
+ },
+ {
+  "id": "f1-30",
+  "type": "factual",
+  "question": "Who counts as Heritage Asset Personnel?",
+  "evidence": [
+   "90% or more of their total working hours"
+  ],
+  "pages": [
+   40
+  ],
+  "answer": "Personnel spending 90% or more of their working hours in the period on Heritage Asset Activities."
+ },
+ {
+  "id": "f1-31",
+  "type": "factual",
+  "question": "How is Indexation defined for the 2023 reporting period?",
+  "evidence": [
+   "average annual inflation rate for the G7 countries"
+  ],
+  "pages": [
+   41
+  ],
+  "answer": "The average annual G7 inflation rate for the year to 31 March 2023, as published by the IMF."
+ },
+ {
+  "id": "f1-32",
+  "type": "table",
+  "question": "In Appendix 3, what is a turbocharger high speed balancing rig and how many are allowed?",
+  "evidence": [
+   "Turbocharger high speed balancing rig",
+   "rotate turbo mainshaft and measure dynamic out of balance"
+  ],
+  "pages": [
+   56
+  ],
+  "answer": "A facility to rotate the turbo mainshaft and measure dynamic out of balance; quantity 1."
+ },
+ {
+  "id": "f1-33",
+  "type": "table",
+  "question": "How many crankshaft grinding machines are listed as transitional capital expenditure qualifying assets?",
+  "evidence": [
+   "Crankshaft grinding machine",
+   "producing PU crankshaft mains and pins"
+  ],
+  "pages": [
+   60
+  ],
+  "answer": "2 (multi-axis machines for producing PU crankshaft mains and pins)."
+ },
+ {
+  "id": "f1-34",
+  "type": "table",
+  "question": "What is the CNC bender listed in Appendix 3 used for?",
+  "evidence": [
+   "CNC controlled pipe bender for up to 150mm outer diameter"
+  ],
+  "pages": [
+   61
+  ],
+  "answer": "A CNC-controlled pipe bender for pipes up to 150 mm outer diameter and 500 mm length; quantity 1."
+ },
+ {
+  "id": "f1-35",
+  "type": "unanswerable",
+  "question": "What is the cost cap that applies to F1 chassis (car) spending for the teams?",
+  "evidence": [],
+  "pages": [],
+  "answer": "Not in this document; it covers only the Power Unit cost cap."
+ },
+ {
+  "id": "f1-36",
+  "type": "unanswerable",
+  "question": "Which Power Unit Manufacturers were found in breach of these regulations in 2023?",
+  "evidence": [],
+  "pages": [],
+  "answer": "Not in the document."
+ }
+]

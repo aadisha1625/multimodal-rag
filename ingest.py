@@ -6,6 +6,7 @@ Processing has two stages so documents become usable quickly:
                         page or uploaded image into more chunks.
 process_document() runs both stages and returns every chunk (used by the evaluation scripts).
 """
+from bisect import bisect_right
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import hashlib
 import io
@@ -16,7 +17,7 @@ import pymupdf
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 from PIL import Image, ImageOps
 
-from config import FIGURE_DIR, IMAGE_TYPES, PDF_TYPES
+from config import CHUNK_OVERLAP, CHUNK_SIZE, CHUNK_STRATEGY, FIGURE_DIR, IMAGE_TYPES, PDF_TYPES
 from vision import describe_image
 
 CAPTION = re.compile(r"^(?:Fig\.?|Figure)\s*\d+", re.I)
@@ -158,12 +159,43 @@ def figure_chunk_text(page, caption, description):
 
 # ---- Stage 1: fast local reading ---------------------------------------------
 
+def fixed_overlap_windows(pages, size=CHUNK_SIZE, overlap=CHUNK_OVERLAP):
+    """Yield (page index, text) for fixed character windows over the whole document.
+
+    Pages are joined with a blank line, so a passage that crosses a page break stays in one
+    chunk. Each window is cited by the page that holds most of its characters. This is the
+    fixed_1000_o200 strategy of chunking_benchmark/chunkers.py.
+    """
+    starts, pos = [], 0
+    for i, page in enumerate(pages):
+        pos += 2 if i else 0
+        starts.append(pos)
+        pos += len(page["text"])
+    text = "\n\n".join(page["text"] for page in pages)
+    ends = [s + len(p["text"]) for s, p in zip(starts, pages)]
+    for start in range(0, len(text), size - overlap):
+        end = min(start + size, len(text))
+        if not text[start:end].strip():
+            continue
+        first = max(bisect_right(starts, start) - 1, 0)
+        last = max(bisect_right(starts, end - 1) - 1, 0)
+        best = max(range(first, last + 1), key=lambda i: min(end, ends[i]) - max(start, starts[i]))
+        yield best, text[start:end].strip()
+
+
 def chunk_text_pages(pages):
     chunks = []
+    if CHUNK_STRATEGY == "fixed_overlap":
+        per_page = {}
+        for i, text in fixed_overlap_windows(pages):
+            index = per_page[i] = per_page.get(i, -1) + 1
+            chunks.append({"page": pages[i]["page"], "source": pages[i]["source"], "text": text,
+                           "type": "text", "chunk_index": index})
     for page in pages:
         base = {"page": page["page"], "source": page["source"]}
-        for index, text in enumerate(SPLITTER.split_text(page["text"])):
-            chunks.append({**base, "text": text, "type": "text", "chunk_index": index})
+        if CHUNK_STRATEGY != "fixed_overlap":
+            for index, text in enumerate(SPLITTER.split_text(page["text"])):
+                chunks.append({**base, "text": text, "type": "text", "chunk_index": index})
         for index, text in enumerate(page.get("tables", [])):
             chunks.append({**base, "text": text, "type": "table", "chunk_index": index})
     return chunks

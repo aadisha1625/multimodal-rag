@@ -1,0 +1,413 @@
+[
+ {
+  "id": "ub-01",
+  "type": "table",
+  "question": "What was Uber's total revenue for the three months ended March 31, 2022, compared with the same period in 2021?",
+  "evidence": [
+   "Revenue $ 2,903 $ 6,854"
+  ],
+  "pages": [
+   6
+  ],
+  "answer": "$6,854 million in Q1 2022 versus $2,903 million in Q1 2021."
+ },
+ {
+  "id": "ub-02",
+  "type": "table",
+  "question": "What was Uber's loss from operations in Q1 2022?",
+  "evidence": [
+   "Loss from operations (1,524) (482)"
+  ],
+  "pages": [
+   6,
+   27,
+   38
+  ],
+  "answer": "$(482) million, compared with $(1,524) million in Q1 2021."
+ },
+ {
+  "id": "ub-03",
+  "type": "table",
+  "question": "What were Uber's basic and diluted net loss per share in Q1 2022?",
+  "evidence": [
+   "Basic $ (0.06) $ (3.03)",
+   "Diluted $ (0.06) $ (3.04)"
+  ],
+  "pages": [
+   6
+  ],
+  "answer": "Basic $(3.03) and diluted $(3.04) per share."
+ },
+ {
+  "id": "ub-04",
+  "type": "table",
+  "question": "How much did Uber spend on research and development in Q1 2022?",
+  "evidence": [
+   "Research and development 515 587"
+  ],
+  "pages": [
+   6,
+   38,
+   40
+  ],
+  "answer": "$587 million, up from $515 million in Q1 2021."
+ },
+ {
+  "id": "ub-05",
+  "type": "table",
+  "question": "What were Uber's total assets as of March 31, 2022 and December 31, 2021?",
+  "evidence": [
+   "Total assets $ 38,774 $ 32,812"
+  ],
+  "pages": [
+   5
+  ],
+  "answer": "$32,812 million at March 31, 2022, down from $38,774 million at December 31, 2021."
+ },
+ {
+  "id": "ub-06",
+  "type": "table",
+  "question": "How much cash and cash equivalents did Uber report on its balance sheet at March 31, 2022?",
+  "evidence": [
+   "Cash and cash equivalents $ 4,295 $ 4,184"
+  ],
+  "pages": [
+   5
+  ],
+  "answer": "$4,184 million (versus $4,295 million at December 31, 2021)."
+ },
+ {
+  "id": "ub-07",
+  "type": "table",
+  "question": "What was the balance of Uber's investments line on the balance sheet at the two dates?",
+  "evidence": [
+   "Investments 11,806 6,247"
+  ],
+  "pages": [
+   5,
+   14
+  ],
+  "answer": "$11,806 million at December 31, 2021 and $6,247 million at March 31, 2022."
+ },
+ {
+  "id": "ub-08",
+  "type": "table",
+  "question": "What was Uber's long-term debt, net of current portion, at March 31, 2022?",
+  "evidence": [
+   "Long-term debt, net of current portion 9,276 9,273"
+  ],
+  "pages": [
+   5
+  ],
+  "answer": "$9,273 million (versus $9,276 million at December 31, 2021)."
+ },
+ {
+  "id": "ub-09",
+  "type": "table",
+  "question": "How did revenue split between Mobility, Delivery and Freight in Q1 2022?",
+  "evidence": [
+   "Mobility revenue $ 853 $ 2,518",
+   "Delivery revenue 1,741 2,512",
+   "Freight revenue 301 1,824"
+  ],
+  "pages": [
+   13
+  ],
+  "answer": "Mobility $2,518 million, Delivery $2,512 million and Freight $1,824 million (2021: $853m, $1,741m, $301m)."
+ },
+ {
+  "id": "ub-10",
+  "type": "table",
+  "question": "How many Monthly Active Platform Consumers and Trips did Uber report for Q1 2022?",
+  "evidence": [
+   "Monthly Active Platform Consumers (“MAPCs”) 98 115 17 %",
+   "Trips 1,447 1,713 18 %"
+  ],
+  "pages": [
+   34
+  ],
+  "answer": "115 million MAPCs (up 17%) and 1,713 million trips (up 18%)."
+ },
+ {
+  "id": "ub-11",
+  "type": "table",
+  "question": "What were Uber's Gross Bookings in Q1 2022 and how fast did they grow?",
+  "evidence": [
+   "Gross Bookings $ 19,536 $ 26,449 35 % 39 %"
+  ],
+  "pages": [
+   34
+  ],
+  "answer": "$26,449 million, up 35% (39% in constant currency) from $19,536 million."
+ },
+ {
+  "id": "ub-12",
+  "type": "factual",
+  "question": "What was Uber's Adjusted EBITDA in Q1 2022?",
+  "evidence": [
+   "Adjusted EBITDA was $168 million"
+  ],
+  "pages": [
+   35,
+   44
+  ],
+  "answer": "$168 million, up $527 million year over year."
+ },
+ {
+  "id": "ub-13",
+  "type": "factual",
+  "question": "What was Uber's Take Rate in Q1 2022?",
+  "evidence": [
+   "Take Rate of 25.9%"
+  ],
+  "pages": [
+   35
+  ],
+  "answer": "25.9%."
+ },
+ {
+  "id": "ub-14",
+  "type": "factual",
+  "question": "What unrealized losses on equity investments did Uber record in Q1 2022?",
+  "evidence": [
+   "$1.9 billion unrealized loss on our Grab investment",
+   "$1.7 billion unrealized loss on our Aurora investments",
+   "$1.4 billion unrealized loss on our Didi investment",
+   "$462 million unrealized loss on our Zomato investment"
+  ],
+  "pages": [
+   23,
+   35,
+   41
+  ],
+  "answer": "Grab $1.9bn, Aurora $1.7bn, Didi $1.4bn and Zomato $462m, part of a $5.6bn net unrealized loss."
+ },
+ {
+  "id": "ub-15",
+  "type": "paraphrased",
+  "question": "Why did Uber's revenue grow faster than its Gross Bookings in Q1 2022?",
+  "evidence": [
+   "acquisition of Tupelo Parent, Inc.",
+   "change in the accounting model for our UK Mobility business"
+  ],
+  "pages": [
+   14,
+   35
+  ],
+  "answer": "A $1.5bn Freight increase from the Transplace (Tupelo Parent) acquisition, a $200m benefit from the UK Mobility accounting model change, and a $600m UK driver-claims accrual that reduced Q1 2021 revenue."
+ },
+ {
+  "id": "ub-16",
+  "type": "factual",
+  "question": "Why did MAPCs decline quarter over quarter at the start of 2022?",
+  "evidence": [
+   "Omicron variant of COVID-19"
+  ],
+  "pages": [
+   34
+  ],
+  "answer": "A slower start to Q1 2022 due to the Omicron variant of COVID-19; MAPCs fell 3 million (3%) quarter over quarter to 115 million."
+ },
+ {
+  "id": "ub-17",
+  "type": "factual",
+  "question": "What impairment did Uber record on its investment in MLU B.V.?",
+  "evidence": [
+   "impairment charge of $182 million"
+  ],
+  "pages": [
+   16
+  ],
+  "answer": "An other-than-temporary impairment of $182 million, mainly due to projections of a protracted Russian recession."
+ },
+ {
+  "id": "ub-18",
+  "type": "factual",
+  "question": "What subscription memberships does Uber offer?",
+  "evidence": [
+   "Uber One, Uber Pass, Rides Pass, and Eats Pass"
+  ],
+  "pages": [
+   13
+  ],
+  "answer": "Uber One, Uber Pass, Rides Pass and Eats Pass; fees are recognised ratably and allocated to Mobility and Delivery."
+ },
+ {
+  "id": "ub-19",
+  "type": "factual",
+  "question": "What did Uber's revolving credit facility amendment of April 2022 change?",
+  "evidence": [
+   "extend the maturity date for the commitments and loans from June 13, 2023 to April 4, 2027"
+  ],
+  "pages": [
+   21
+  ],
+  "answer": "It provided about $2.2bn of commitments and extended maturity from June 13, 2023 to April 4, 2027, among other changes."
+ },
+ {
+  "id": "ub-20",
+  "type": "factual",
+  "question": "What percentage of Freight Holding did Uber own at March 31, 2022?",
+  "evidence": [
+   "we owned 78% of the issued and outstanding capital stock of our subsidiary Freight Holding"
+  ],
+  "pages": [
+   32
+  ],
+  "answer": "78% of issued and outstanding stock (75% fully diluted)."
+ },
+ {
+  "id": "ub-21",
+  "type": "factual",
+  "question": "What gain did Uber recognise on the sale of its ATG business, and to whom was it sold?",
+  "evidence": [
+   "$1.6 billion gain on the sale of Apparate USA LLC"
+  ],
+  "pages": [
+   23
+  ],
+  "answer": "A $1.6 billion gain on the sale of Apparate USA LLC (the ATG Business) to Aurora Innovation in January 2021."
+ },
+ {
+  "id": "ub-22",
+  "type": "factual",
+  "question": "By how much did Mobility revenue and Mobility adjusted EBITDA grow year over year?",
+  "evidence": [
+   "Mobility revenue increased $1.7 billion, or 195%"
+  ],
+  "pages": [
+   42
+  ],
+  "answer": "Mobility revenue rose $1.7bn (195%) and Mobility adjusted EBITDA rose $320m (107%)."
+ },
+ {
+  "id": "ub-23",
+  "type": "factual",
+  "question": "How did Delivery's Take Rate change in Q1 2022?",
+  "evidence": [
+   "Take Rate improved to 18.1% from 14.0%"
+  ],
+  "pages": [
+   43
+  ],
+  "answer": "It improved to 18.1% from 14.0%, driven by larger basket sizes among other factors."
+ },
+ {
+  "id": "ub-24",
+  "type": "factual",
+  "question": "How much did Freight revenue grow and why?",
+  "evidence": [
+   "Freight revenue increased $1.5 billion, or 506%"
+  ],
+  "pages": [
+   43
+  ],
+  "answer": "By $1.5bn (506%), mainly due to the Transplace acquisition, plus growth in shippers, carriers and volumes."
+ },
+ {
+  "id": "ub-25",
+  "type": "factual",
+  "question": "What drove the increase in operations and support expenses?",
+  "evidence": [
+   "Operations and support expenses increased $151 million, or 36%"
+  ],
+  "pages": [
+   39
+  ],
+  "answer": "An increase of $151m (36%), mostly $87m higher headcount costs, $35m external contractors and $5m stock-based compensation."
+ },
+ {
+  "id": "ub-26",
+  "type": "factual",
+  "question": "How much stock-based compensation expense was included in Q1 2022 net loss?",
+  "evidence": [
+   "$359 million of stock-based compensation expense"
+  ],
+  "pages": [
+   35,
+   48
+  ],
+  "answer": "$359 million (versus $281 million in Q1 2021)."
+ },
+ {
+  "id": "ub-27",
+  "type": "multi_hop",
+  "question": "What was Uber's net loss attributable to the company in Q1 2022, and what was the main cause?",
+  "evidence": [
+   "Net loss attributable to Uber Technologies, Inc. was $5.9 billion",
+   "unrealized loss on debt and equity securities"
+  ],
+  "pages": [
+   23,
+   35
+  ],
+  "answer": "$5.9 billion, mainly due to a $5.6 billion pre-tax unrealized loss on debt and equity securities (Grab, Aurora, Didi, Zomato)."
+ },
+ {
+  "id": "ub-28",
+  "type": "factual",
+  "question": "What is California's AB5 test for classifying workers?",
+  "evidence": [
+   "referred to as the “ABC” test"
+  ],
+  "pages": [
+   28
+  ],
+  "answer": "AB5 codifies the \"ABC\" test from Dynamex to decide whether a worker is an employee under California law."
+ },
+ {
+  "id": "ub-29",
+  "type": "factual",
+  "question": "What status was claimed by the UK drivers in the Aslam and Farrar case?",
+  "evidence": [
+   "claim by 25 Drivers, including Mr. Y. Aslam and Mr. J. Farrar"
+  ],
+  "pages": [
+   29,
+   33
+  ],
+  "answer": "That they should be classified as \"workers\", a category between independent contractors and employees."
+ },
+ {
+  "id": "ub-30",
+  "type": "multi_hop",
+  "question": "How did net cash from operating activities and free cash flow change between Q1 2021 and Q1 2022?",
+  "evidence": [
+   "Net cash provided by (used in) operating activities $ (611) $ 15",
+   "Free cash flow $ (682) $ (47)"
+  ],
+  "pages": [
+   34,
+   47
+  ],
+  "answer": "Operating cash flow moved from $(611)m to $15m, and free cash flow from $(682)m to $(47)m."
+ },
+ {
+  "id": "ub-31",
+  "type": "factual",
+  "question": "Why did Uber record an income tax benefit in Q1 2022?",
+  "evidence": [
+   "Income tax benefit increased by $417 million"
+  ],
+  "pages": [
+   41
+  ],
+  "answer": "The benefit rose $417m, mainly from the deferred US tax impact of the Grab and Aurora investments and US losses, offset by foreign taxes."
+ },
+ {
+  "id": "ub-32",
+  "type": "unanswerable",
+  "question": "How many drivers did Uber have in India at the end of Q1 2022?",
+  "evidence": [],
+  "pages": [],
+  "answer": "Not in the document."
+ },
+ {
+  "id": "ub-33",
+  "type": "unanswerable",
+  "question": "What was Uber's revenue guidance for the full year 2023?",
+  "evidence": [],
+  "pages": [],
+  "answer": "Not in the document."
+ }
+]

@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-28T13:48:14+00:00",
+  "embedder": "onnx-minilm (chroma)",
+  "python": "3.13.18",
+  "machine": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
+  "top_k": 10,
+  "context_k": 5,
+  "budget_tokens": 1200,
+  "winner_A": "fixed_1000_o200",
+  "documents": [
+    "rag_survey",
+    "tracemonkey_paper",
+    "f1_financial_regulations",
+    "uber_10q_q1_2022",
+    "climate_change_notes"
+  ],
+  "questions": 168
+}
