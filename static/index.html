@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Document Intelligence</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="panel">
+    <header class="brand">
+      <svg class="logo" viewBox="0 0 32 32" aria-hidden="true">
+        <rect x="6" y="3" width="17" height="23" rx="3" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M10 9h9M10 13h9M10 17h5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="22" cy="22" r="5" fill="var(--panel)" stroke="currentColor" stroke-width="2"/>
+        <path d="M25.6 25.6 29 29" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <div>
+        <h1>Document Intelligence</h1>
+        <p>Cited answers from text, tables and figures</p>
+      </div>
+    </header>
+
+    <section class="upload" aria-label="Upload a document">
+      <label id="drop" class="drop" tabindex="0">
+        <input id="file" type="file" accept=".pdf,.png,.jpg,.jpeg,.webp" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m0 0-4 4m4-4 4 4M4 16v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <strong>Drop a PDF or image</strong>
+        <span>or click to browse · PDF, PNG, JPG, WEBP · up to 50 MB</span>
+      </label>
+      <div id="job" class="job" hidden>
+        <div class="job-head"><span id="job-stage">Starting</span><span id="job-count"></span></div>
+        <div class="bar"><div id="job-bar"></div></div>
+        <p id="job-name" class="muted"></p>
+      </div>
+      <p id="upload-error" class="error" role="alert" hidden></p>
+    </section>
+
+    <section id="doc" class="doc" hidden>
+      <h2>Active document</h2>
+      <div class="doc-card">
+        <span id="doc-kind" class="doc-kind">PDF</span>
+        <div class="doc-text">
+          <p id="doc-name" class="doc-name"></p>
+          <p id="doc-meta" class="muted"></p>
+        </div>
+      </div>
+      <dl class="stats">
+        <div><dt>Text passages</dt><dd id="stat-text">0</dd></div>
+        <div><dt>Table rows</dt><dd id="stat-table">0</dd></div>
+        <div><dt>Figures</dt><dd id="stat-image">0</dd></div>
+      </dl>
+      <div id="gallery-wrap" hidden>
+        <h2>Figures</h2>
+        <div id="gallery" class="gallery"></div>
+      </div>
+    </section>
+  </aside>
+
+  <main class="chat">
+    <div id="thread" class="thread" aria-live="polite">
+      <div id="empty" class="empty">
+        <h2>Ask your document anything</h2>
+        <ol class="steps">
+          <li><strong>Upload</strong> a PDF, a scanned page, a chart or a photo.</li>
+          <li><strong>Wait</strong> while text, tables and figures are read and indexed.</li>
+          <li><strong>Ask</strong> — answers cite the pages they come from, and figures are shown with the sources.</li>
+        </ol>
+        <div class="examples" id="examples">
+          <button type="button">Summarise the main contribution of this document.</button>
+          <button type="button">What does Figure 1 show?</button>
+          <button type="button">What information do the tables contain?</button>
+        </div>
+      </div>
+    </div>
+    <form id="composer" class="composer">
+      <textarea id="question" rows="1" placeholder="Upload a document to start asking questions" disabled></textarea>
+      <button id="ask" type="submit" disabled>Ask</button>
+    </form>
+    <p class="hint">Enter to send · Shift+Enter for a new line · Each question is answered on its own</p>
+  </main>
+</div>
+
+<dialog id="lightbox">
+  <img alt="">
+  <p class="caption"></p>
+  <button type="button" class="close" aria-label="Close">Close</button>
+</dialog>
+
+<script src="/static/markdown.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>
