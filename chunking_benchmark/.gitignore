@@ -1,0 +1,9 @@
+cache/
+results/contexts/*
+!results/contexts/A__fixed_1000_o200__rows__hybrid.jsonl
+!results/contexts/A__small_to_big__rows__hybrid.jsonl
+!results/contexts/A__semantic_p95__rows__hybrid.jsonl
+!results/contexts/A__section__rows__hybrid.jsonl
+!results/contexts/A__token_256__rows__hybrid.jsonl
+!results/contexts/A__recursive_1000_per_page__rows__hybrid.jsonl
+!results/contexts/A__fixed_512__rows__hybrid.jsonl

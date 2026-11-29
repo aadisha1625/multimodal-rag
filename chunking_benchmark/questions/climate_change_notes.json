@@ -1,0 +1,401 @@
+[
+ {
+  "id": "cc-01",
+  "type": "factual",
+  "question": "What does the term \"global climate\" encompass?",
+  "evidence": [
+   "temperature, precipitation, and wind patterns"
+  ],
+  "pages": [
+   1
+  ],
+  "answer": "The planet's overall weather patterns, including temperature, precipitation and wind patterns, over an extended period."
+ },
+ {
+  "id": "cc-02",
+  "type": "factual",
+  "question": "Which natural records do scientists use to understand past climate conditions?",
+  "evidence": [
+   "Ice core samples, tree rings, and ocean sediments"
+  ],
+  "pages": [
+   1
+  ],
+  "answer": "Ice core samples, tree rings and ocean sediments."
+ },
+ {
+  "id": "cc-03",
+  "type": "factual",
+  "question": "What is oil primarily used for, according to the document?",
+  "evidence": [
+   "Oil is used primarily for transportation fuels"
+  ],
+  "pages": [
+   2
+  ],
+  "answer": "Transportation fuels such as gasoline and diesel."
+ },
+ {
+  "id": "cc-04",
+  "type": "paraphrased",
+  "question": "How does cutting down forests make the greenhouse effect worse?",
+  "evidence": [
+   "Forests act as carbon sinks",
+   "stored carbon is released back into the atmosphere"
+  ],
+  "pages": [
+   2
+  ],
+  "answer": "Forests are carbon sinks; clearing them releases stored carbon and leaves fewer trees to absorb CO2."
+ },
+ {
+  "id": "cc-06",
+  "type": "factual",
+  "question": "How do livestock contribute to greenhouse gas emissions?",
+  "evidence": [
+   "Ruminant animals, such as cows and sheep, produce methane during digestion"
+  ],
+  "pages": [
+   3
+  ],
+  "answer": "Ruminants such as cows and sheep produce methane during digestion, and manure management adds methane and nitrous oxide."
+ },
+ {
+  "id": "cc-07",
+  "type": "factual",
+  "question": "Which greenhouse gas is released by synthetic fertilizers?",
+  "evidence": [
+   "synthetic fertilizers in agriculture releases nitrous oxide"
+  ],
+  "pages": [
+   3
+  ],
+  "answer": "Nitrous oxide."
+ },
+ {
+  "id": "cc-08",
+  "type": "factual",
+  "question": "How much have global temperatures risen since the late 19th century?",
+  "evidence": [
+   "about 1.2 degrees Celsius (2.2 degrees Fahrenheit)"
+  ],
+  "pages": [
+   3
+  ],
+  "answer": "About 1.2 °C (2.2 °F)."
+ },
+ {
+  "id": "cc-09",
+  "type": "factual",
+  "question": "How fast is the Arctic warming compared with the global average?",
+  "evidence": [
+   "more than twice the global average rate"
+  ],
+  "pages": [
+   4
+  ],
+  "answer": "More than twice the global average rate."
+ },
+ {
+  "id": "cc-10",
+  "type": "factual",
+  "question": "What flood management strategies does the document suggest?",
+  "evidence": [
+   "improved drainage systems, green infrastructure, and floodplain restoration"
+  ],
+  "pages": [
+   4
+  ],
+  "answer": "Improved drainage systems, green infrastructure and floodplain restoration."
+ },
+ {
+  "id": "cc-11",
+  "type": "factual",
+  "question": "What causes coral bleaching?",
+  "evidence": [
+   "Ocean acidification and warming waters contribute to coral bleaching"
+  ],
+  "pages": [
+   5
+  ],
+  "answer": "Ocean acidification and warming waters."
+ },
+ {
+  "id": "cc-12",
+  "type": "comparison",
+  "question": "What is the difference between mitigation and adaptation?",
+  "evidence": [
+   "two-pronged approach: mitigation and adaptation",
+   "reducing or preventing the emission of greenhouse gases"
+  ],
+  "pages": [
+   5
+  ],
+  "answer": "Mitigation reduces or prevents greenhouse gas emissions; adaptation adjusts social, economic and environmental practices to minimise damage from climate change."
+ },
+ {
+  "id": "cc-13",
+  "type": "factual",
+  "question": "What is the environmental drawback of hydroelectric power mentioned?",
+  "evidence": [
+   "environmental impacts on river ecosystems"
+  ],
+  "pages": [
+   5
+  ],
+  "answer": "It can harm river ecosystems, so energy needs must be balanced with conservation."
+ },
+ {
+  "id": "cc-14",
+  "type": "factual",
+  "question": "What warming limits does the Paris Agreement aim for?",
+  "evidence": [
+   "well below 2 degrees Celsius above pre-industrial levels",
+   "limit the increase to 1.5 degrees Celsius"
+  ],
+  "pages": [
+   6,
+   10,
+   23
+  ],
+  "answer": "Well below 2 °C above pre-industrial levels, pursuing efforts to limit warming to 1.5 °C."
+ },
+ {
+  "id": "cc-15",
+  "type": "factual",
+  "question": "What are NDCs?",
+  "evidence": [
+   "nationally determined contributions (NDCs)"
+  ],
+  "pages": [
+   10,
+   23
+  ],
+  "answer": "Nationally determined contributions: each country's climate action plans and targets under the Paris Agreement."
+ },
+ {
+  "id": "cc-16",
+  "type": "factual",
+  "question": "What do carbon capture and storage technologies do?",
+  "evidence": [
+   "capture CO2 emissions from industrial sources and store them underground"
+  ],
+  "pages": [
+   7
+  ],
+  "answer": "They capture CO2 from industrial sources and store it underground, which helps hard-to-abate sectors reach net zero."
+ },
+ {
+  "id": "cc-17",
+  "type": "factual",
+  "question": "Which new solar technologies promise higher efficiency and lower costs?",
+  "evidence": [
+   "perovskite solar cells and solar paint"
+  ],
+  "pages": [
+   8
+  ],
+  "answer": "Perovskite solar cells and solar paint."
+ },
+ {
+  "id": "cc-18",
+  "type": "factual",
+  "question": "Why are offshore wind farms located far from shore?",
+  "evidence": [
+   "winds are stronger and more consistent"
+  ],
+  "pages": [
+   8
+  ],
+  "answer": "Because winds there are stronger and more consistent."
+ },
+ {
+  "id": "cc-19",
+  "type": "factual",
+  "question": "What is direct air capture?",
+  "evidence": [
+   "removing CO2 directly from the atmosphere"
+  ],
+  "pages": [
+   8
+  ],
+  "answer": "A technology that removes CO2 directly from the atmosphere for storage or industrial use."
+ },
+ {
+  "id": "cc-20",
+  "type": "factual",
+  "question": "What is agroforestry and what are its benefits?",
+  "evidence": [
+   "Agroforestry integrates trees and shrubs into agricultural landscapes"
+  ],
+  "pages": [
+   9
+  ],
+  "answer": "Integrating trees and shrubs into farmland, which enhances biodiversity, improves soil health and sequesters carbon."
+ },
+ {
+  "id": "cc-21",
+  "type": "factual",
+  "question": "Which bioengineering approaches are mentioned for carbon sequestration?",
+  "evidence": [
+   "biochar production and algae cultivation"
+  ],
+  "pages": [
+   12
+  ],
+  "answer": "Biochar production and algae cultivation."
+ },
+ {
+  "id": "cc-22",
+  "type": "factual",
+  "question": "What is ex-situ conservation?",
+  "evidence": [
+   "zoos, botanical gardens, and seed banks"
+  ],
+  "pages": [
+   14
+  ],
+  "answer": "Protecting species outside their natural habitats, e.g. in zoos, botanical gardens and seed banks."
+ },
+ {
+  "id": "cc-23",
+  "type": "factual",
+  "question": "Which vector-borne diseases are affected by climate change?",
+  "evidence": [
+   "malaria, dengue fever, and Lyme disease"
+  ],
+  "pages": [
+   15
+  ],
+  "answer": "Malaria, dengue fever and Lyme disease."
+ },
+ {
+  "id": "cc-24",
+  "type": "factual",
+  "question": "What is environmental racism?",
+  "evidence": [
+   "disproportionate exposure of communities of color to environmental hazards"
+  ],
+  "pages": [
+   19
+  ],
+  "answer": "The disproportionate exposure of communities of colour to environmental hazards, including those worsened by climate change."
+ },
+ {
+  "id": "cc-25",
+  "type": "factual",
+  "question": "What are examples of sustainable finance instruments?",
+  "evidence": [
+   "Green bonds, climate funds, and impact investing"
+  ],
+  "pages": [
+   21
+  ],
+  "answer": "Green bonds, climate funds and impact investing (ESG-based investment)."
+ },
+ {
+  "id": "cc-26",
+  "type": "factual",
+  "question": "How is green hydrogen produced, and which sectors could it decarbonize?",
+  "evidence": [
+   "Electrolysis, which uses renewable electricity to produce hydrogen from water",
+   "heavy industry and long-haul transport"
+  ],
+  "pages": [
+   22
+  ],
+  "answer": "By electrolysis of water using renewable electricity; it could decarbonize hard-to-electrify sectors such as heavy industry and long-haul transport."
+ },
+ {
+  "id": "cc-27",
+  "type": "factual",
+  "question": "What does the Kigali Amendment target?",
+  "evidence": [
+   "Kigali Amendment",
+   "hydrofluorocarbons (HFCs)"
+  ],
+  "pages": [
+   24
+  ],
+  "answer": "Hydrofluorocarbons (HFCs), potent greenhouse gases, under the Montreal Protocol."
+ },
+ {
+  "id": "cc-28",
+  "type": "factual",
+  "question": "What does the Green Climate Fund do?",
+  "evidence": [
+   "The Green Climate Fund (GCF) supports climate mitigation and adaptation projects in developing countries"
+  ],
+  "pages": [
+   24
+  ],
+  "answer": "It funds mitigation and adaptation projects in developing countries."
+ },
+ {
+  "id": "cc-29",
+  "type": "factual",
+  "question": "What is the Conference of the Parties?",
+  "evidence": [
+   "supreme decision-making body of the United Nations Framework Convention on Climate Change"
+  ],
+  "pages": [
+   29
+  ],
+  "answer": "The supreme decision-making body of the UNFCCC, where signatory countries negotiate and review climate agreements."
+ },
+ {
+  "id": "cc-30",
+  "type": "factual",
+  "question": "Which climate movements are named as cultural movements?",
+  "evidence": [
+   "Fridays for Future, Extinction Rebellion, and the Sunrise Movement"
+  ],
+  "pages": [
+   32
+  ],
+  "answer": "Fridays for Future, Extinction Rebellion and the Sunrise Movement."
+ },
+ {
+  "id": "cc-31",
+  "type": "multi_hop",
+  "question": "Which two roles does AI play across the document's technology sections?",
+  "evidence": [
+   "AI and machine learning can optimize energy use",
+   "AI can analyze large datasets to optimize energy systems"
+  ],
+  "pages": [
+   12,
+   23
+  ],
+  "answer": "Optimising energy use and smart grids, predicting climate patterns and impacts, climate modelling, precision agriculture and better disaster response."
+ },
+ {
+  "id": "cc-32",
+  "type": "multi_hop",
+  "question": "What policy instruments are used to address climate change, and what do market-based mechanisms do?",
+  "evidence": [
+   "regulations, marketbased mechanisms, and voluntary agreements",
+   "carbon pricing and emissions trading"
+  ],
+  "pages": [
+   29
+  ],
+  "answer": "Regulations, market-based mechanisms and voluntary agreements; market-based mechanisms such as carbon pricing and emissions trading create economic incentives to cut emissions."
+ },
+ {
+  "id": "cc-33",
+  "type": "unanswerable",
+  "question": "Who is the author of this document and when was it published?",
+  "evidence": [],
+  "pages": [],
+  "answer": "Not stated in the document."
+ },
+ {
+  "id": "cc-34",
+  "type": "unanswerable",
+  "question": "What was the global average CO2 concentration in parts per million in 2023 according to the document?",
+  "evidence": [],
+  "pages": [],
+  "answer": "Not in the document."
+ }
+]

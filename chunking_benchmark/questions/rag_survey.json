@@ -1,0 +1,501 @@
+[
+ {
+  "id": "rag-01",
+  "type": "factual",
+  "question": "What limitations of large language models motivate the use of Retrieval-Augmented Generation?",
+  "evidence": [
+   "hallucination",
+   "outdated knowledge",
+   "untraceable reasoning"
+  ],
+  "pages": [
+   1,
+   3
+  ],
+  "answer": "Hallucination, outdated knowledge, and non-transparent, untraceable reasoning processes; RAG adds knowledge from external databases to improve accuracy and credibility."
+ },
+ {
+  "id": "rag-02",
+  "type": "factual",
+  "question": "What are the three main stages of Naive RAG, and what happens in each stage?",
+  "evidence": [
+   "cleaning and extraction of raw data",
+   "transform the query into a vector representation",
+   "Input the original question and the retrieved chunks"
+  ],
+  "pages": [
+   3
+  ],
+  "answer": "Indexing (clean, extract, chunk, embed and store documents), retrieval (embed the query with the same model and fetch the top K most similar chunks) and generation (the query and retrieved chunks are combined into a prompt for the LLM)."
+ },
+ {
+  "id": "rag-03",
+  "type": "paraphrased",
+  "question": "How does a RAG system find document passages that match the meaning of a user's question?",
+  "evidence": [
+   "same encoding model",
+   "top K chunks"
+  ],
+  "pages": [
+   3
+  ],
+  "answer": "It encodes the query with the same encoding model used for indexing, computes similarity between the query vector and chunk vectors, and retrieves the top K most similar chunks."
+ },
+ {
+  "id": "rag-06",
+  "type": "factual",
+  "question": "What are the three groups of drawbacks of Naive RAG?",
+  "evidence": [
+   "Retrieval Challenges",
+   "Generation Difficulties",
+   "Augmentation Hurdles"
+  ],
+  "pages": [
+   3
+  ],
+  "answer": "Retrieval challenges (poor precision and recall), generation difficulties (hallucination, irrelevance, toxicity or bias) and augmentation hurdles (disjointed outputs, redundancy, repetition)."
+ },
+ {
+  "id": "rag-07",
+  "type": "factual",
+  "question": "Which indexing techniques does Advanced RAG use to tackle indexing issues?",
+  "evidence": [
+   "sliding window approach",
+   "fine-grained segmentation",
+   "incorporation of metadata"
+  ],
+  "pages": [
+   3
+  ],
+  "answer": "A sliding window approach, fine-grained segmentation and the incorporation of metadata."
+ },
+ {
+  "id": "rag-08",
+  "type": "paraphrased",
+  "question": "Why might giving an LLM all the retrieved documents make its answer worse, and what can be done about it?",
+  "evidence": [
+   "information overload",
+   "shortening",
+   "rerank"
+  ],
+  "pages": [
+   4
+  ],
+  "answer": "Feeding all relevant documents can cause information overload that dilutes focus on key details; post-retrieval work reranks chunks and compresses or shortens the context to keep the essential information."
+ },
+ {
+  "id": "rag-09",
+  "type": "factual",
+  "question": "What new modules does Modular RAG introduce?",
+  "evidence": [
+   "Search module",
+   "RAG-Fusion",
+   "Memory module",
+   "Predict module",
+   "Task Adapter module"
+  ],
+  "pages": [
+   4,
+   5
+  ],
+  "answer": "Search, RAG-Fusion, Memory, Routing, Predict and Task Adapter modules."
+ },
+ {
+  "id": "rag-10",
+  "type": "factual",
+  "question": "Which Modular RAG patterns replace the Retrieve-Read process with alternatives?",
+  "evidence": [
+   "Rewrite-Retrieve-Read",
+   "Generate-Read",
+   "Recite-Read"
+  ],
+  "pages": [
+   5,
+   9
+  ],
+  "answer": "Rewrite-Retrieve-Read, Generate-Read and Recite-Read, among other rearranged module patterns."
+ },
+ {
+  "id": "rag-11",
+  "type": "comparison",
+  "question": "How do Naive RAG, Advanced RAG, and Modular RAG differ?",
+  "evidence": [
+   "Retrieve-Read",
+   "pre-retrieval and post-retrieval strategies",
+   "Modular RAG"
+  ],
+  "pages": [
+   3,
+   4,
+   5,
+   9
+  ],
+  "answer": "Naive RAG is a basic retrieve-read pipeline; Advanced RAG adds pre-retrieval and post-retrieval optimisation; Modular RAG adds specialised, replaceable modules and flexible flows such as iterative and adaptive retrieval."
+ },
+ {
+  "id": "rag-12",
+  "type": "paraphrased",
+  "question": "What analogy does the paper use to contrast RAG with fine-tuning?",
+  "evidence": [
+   "tailored textbook",
+   "internalizing knowledge"
+  ],
+  "pages": [
+   5
+  ],
+  "answer": "RAG is like giving a model a tailored textbook to look things up in; fine-tuning is like a student internalising knowledge over time."
+ },
+ {
+  "id": "rag-13",
+  "type": "comparison",
+  "question": "How does RAG differ from fine-tuning when knowledge changes, and can the two approaches be combined?",
+  "evidence": [
+   "fine-tuning",
+   "RAG"
+  ],
+  "pages": [
+   5
+  ],
+  "answer": "RAG suits dynamic knowledge because the external store can be updated without retraining, while fine-tuning bakes knowledge in and needs retraining; the two are complementary and can be combined."
+ },
+ {
+  "id": "rag-14",
+  "type": "factual",
+  "question": "What did studies find when comparing RAG with unsupervised fine-tuning for new and existing knowledge?",
+  "evidence": [
+   "unsupervised fine-tuning"
+  ],
+  "pages": [
+   5
+  ],
+  "answer": "RAG consistently outperformed unsupervised fine-tuning for both existing and entirely new knowledge; LLMs struggle to learn new facts through unsupervised fine-tuning."
+ },
+ {
+  "id": "rag-15",
+  "type": "table",
+  "question": "According to Table I, what are RAPTOR's retrieval source, data type, granularity, augmentation stage, and retrieval process?",
+  "evidence": [
+   "Method: RAPTOR",
+   "Retrieval Source: Dataset-base",
+   "Retrieval Granularity: Chunk",
+   "Augmentation Stage: Inference",
+   "Retrieval process: Recursive"
+  ],
+  "pages": [
+   6
+  ],
+  "answer": "Dataset-base source, text data, chunk granularity, inference stage, recursive retrieval process."
+ },
+ {
+  "id": "rag-16",
+  "type": "table",
+  "question": "In Table I, what retrieval granularity does DenseX use, and what is its retrieval source?",
+  "evidence": [
+   "Method: DenseX",
+   "Retrieval Source: FactoidWiki",
+   "Retrieval Granularity: Proposition"
+  ],
+  "pages": [
+   6
+  ],
+  "answer": "Proposition granularity, retrieved from FactoidWiki."
+ },
+ {
+  "id": "rag-17",
+  "type": "table",
+  "question": "According to Table I, which retrieval process does FLARE use?",
+  "evidence": [
+   "Method: FLARE",
+   "Retrieval process: Adaptive"
+  ],
+  "pages": [
+   6
+  ],
+  "answer": "Adaptive retrieval (search engine and Wikipedia sources, sentence granularity, tuning stage)."
+ },
+ {
+  "id": "rag-18",
+  "type": "table",
+  "question": "Which retrieval source and granularity does Table I list for KnowledGPT?",
+  "evidence": [
+   "Method: KnowledGPT",
+   "Retrieval Granularity: Triplet"
+  ],
+  "pages": [
+   6
+  ],
+  "answer": "A knowledge graph (KG) data type with triplet granularity, applied at inference with a multi-time retrieval process."
+ },
+ {
+  "id": "rag-19",
+  "type": "multi_hop",
+  "question": "Which retrieval process does RAPTOR use in Table I, and which metrics does the paper identify for evaluating retrieval quality?",
+  "evidence": [
+   "Method: RAPTOR",
+   "Retrieval process: Recursive",
+   "Hit Rate",
+   "MRR",
+   "NDCG"
+  ],
+  "pages": [
+   6,
+   10,
+   12,
+   14
+  ],
+  "answer": "RAPTOR uses a recursive retrieval process; retrieval quality is evaluated with Hit Rate, MRR and NDCG."
+ },
+ {
+  "id": "rag-20",
+  "type": "factual",
+  "question": "Why are PDFs containing tables difficult for conventional RAG systems?",
+  "evidence": [
+   "separate tables",
+   "similarity searches",
+   "Text-2-SQL"
+  ],
+  "pages": [
+   3,
+   4,
+   7
+  ],
+  "answer": "Chunking can separate or corrupt tables and mixed text-and-table data complicates similarity searches; approaches include Text-2-SQL queries and converting tables to text."
+ },
+ {
+  "id": "rag-21",
+  "type": "factual",
+  "question": "What retrieval granularities are discussed, from finest to coarsest?",
+  "evidence": [
+   "Token, Phrase, Sentence, Proposition, Chunks, Document"
+  ],
+  "pages": [
+   8
+  ],
+  "answer": "Token, phrase, sentence, proposition, chunk and document (and entity, triplet and sub-graph for knowledge graphs)."
+ },
+ {
+  "id": "rag-22",
+  "type": "factual",
+  "question": "How does the paper define propositions as a retrieval unit?",
+  "evidence": [
+   "atomic expressions"
+  ],
+  "pages": [
+   8
+  ],
+  "answer": "Propositions are atomic expressions in the text, each encapsulating a unique factual segment in a concise, self-contained natural language format."
+ },
+ {
+  "id": "rag-23",
+  "type": "factual",
+  "question": "What are the trade-offs between larger and smaller chunks, and how does Small2Big address context limitations?",
+  "evidence": [
+   "Small2Big",
+   "noise",
+   "preceding and following"
+  ],
+  "pages": [
+   8
+  ],
+  "answer": "Larger chunks capture more context but add noise and cost; smaller chunks lose context. Small2Big retrieves small units (sentences) and supplies the preceding and following sentences as context."
+ },
+ {
+  "id": "rag-24",
+  "type": "false_premise",
+  "question": "What exact chunk size and overlap does the paper recommend as universally optimal for all RAG applications?",
+  "evidence": [
+   "100, 256, 512",
+   "noise"
+  ],
+  "pages": [
+   8
+  ],
+  "answer": "None; the paper only notes common fixed token sizes (100, 256, 512) and the trade-off between context and noise, and recommends no universal setting."
+ },
+ {
+  "id": "rag-25",
+  "type": "factual",
+  "question": "What metadata can be attached to chunks to filter retrieval?",
+  "evidence": [
+   "page number",
+   "file name",
+   "timestamp"
+  ],
+  "pages": [
+   8
+  ],
+  "answer": "Metadata such as page number, file name, author, category and timestamp, which can be used to filter retrieval."
+ },
+ {
+  "id": "rag-27",
+  "type": "factual",
+  "question": "What structural index types does the paper describe?",
+  "evidence": [
+   "Hierarchical index structure",
+   "Knowledge Graph index"
+  ],
+  "pages": [
+   8
+  ],
+  "answer": "A hierarchical index structure (parent-child nodes with summaries) and a knowledge graph index."
+ },
+ {
+  "id": "rag-28",
+  "type": "factual",
+  "question": "Which query expansion techniques are described?",
+  "evidence": [
+   "Multi-Query",
+   "Sub-Query",
+   "Chain-of-Verification"
+  ],
+  "pages": [
+   4,
+   8
+  ],
+  "answer": "Multi-query, sub-query and Chain-of-Verification (CoVe)."
+ },
+ {
+  "id": "rag-30",
+  "type": "factual",
+  "question": "What problem arises when relevant information is placed in the middle of a long context?",
+  "evidence": [
+   "Lost in the middle"
+  ],
+  "pages": [
+   10
+  ],
+  "answer": "The \"lost in the middle\" problem: LLMs attend mostly to the beginning and end of long texts and overlook the middle."
+ },
+ {
+  "id": "rag-32",
+  "type": "comparison",
+  "question": "What is the difference between iterative, recursive, and adaptive retrieval?",
+  "evidence": [
+   "Iterative Retrieval",
+   "Recursive Retrieval",
+   "Adaptive Retrieval"
+  ],
+  "pages": [
+   4,
+   5,
+   10,
+   11
+  ],
+  "answer": "Iterative retrieval alternates retrieval and generation; recursive retrieval refines queries or breaks problems into sub-problems; adaptive retrieval lets the LLM decide whether and when to retrieve and when to stop."
+ },
+ {
+  "id": "rag-33",
+  "type": "factual",
+  "question": "Which systems are examples of adaptive retrieval?",
+  "evidence": [
+   "FLARE",
+   "Self-RAG",
+   "reflection tokens"
+  ],
+  "pages": [
+   5,
+   6,
+   11,
+   12
+  ],
+  "answer": "FLARE and Self-RAG; Self-RAG uses reflection tokens to decide when to retrieve."
+ },
+ {
+  "id": "rag-34",
+  "type": "factual",
+  "question": "What is the difference between context relevance, answer faithfulness, and answer relevance?",
+  "evidence": [
+   "Context Relevance",
+   "Answer Faithfulness",
+   "Answer Relevance"
+  ],
+  "pages": [
+   12,
+   14,
+   15
+  ],
+  "answer": "Context relevance: retrieved context is precise and specific; answer faithfulness: the answer stays consistent with the retrieved context; answer relevance: the answer addresses the posed question."
+ },
+ {
+  "id": "rag-35",
+  "type": "factual",
+  "question": "What four abilities does the paper say a RAG system needs?",
+  "evidence": [
+   "noise robustness",
+   "negative rejection",
+   "information integration",
+   "counterfactual robustness"
+  ],
+  "pages": [
+   12,
+   14,
+   15
+  ],
+  "answer": "Noise robustness, negative rejection, information integration and counterfactual robustness."
+ },
+ {
+  "id": "rag-36",
+  "type": "paraphrased",
+  "question": "If retrieved passages do not contain enough information to answer a question, what ability checks whether the system avoids answering?",
+  "evidence": [
+   "negative rejection"
+  ],
+  "pages": [
+   12,
+   14,
+   15
+  ],
+  "answer": "Negative rejection: refraining from answering when retrieved documents lack the necessary knowledge."
+ },
+ {
+  "id": "rag-37",
+  "type": "factual",
+  "question": "Which automated evaluation tools for RAG are named?",
+  "evidence": [
+   "RAGAS",
+   "ARES",
+   "TruLens"
+  ],
+  "pages": [
+   14,
+   15
+  ],
+  "answer": "RAGAS, ARES and TruLens."
+ },
+ {
+  "id": "rag-38",
+  "type": "factual",
+  "question": "What does the paper say about including irrelevant documents in the context?",
+  "evidence": [
+   "irrelevant documents"
+  ],
+  "pages": [
+   14
+  ],
+  "answer": "Counterintuitively, including irrelevant documents can unexpectedly increase accuracy by over 30%, contrary to the assumption that it reduces quality."
+ },
+ {
+  "id": "rag-39",
+  "type": "unanswerable",
+  "question": "What exact ChromaDB collection name and local database folder does this paper prescribe for implementing its RAG system?",
+  "evidence": [],
+  "pages": [],
+  "answer": "Not in the document; the paper prescribes no implementation settings."
+ },
+ {
+  "id": "rag-40",
+  "type": "unanswerable",
+  "question": "What are the exact steps given in this paper for creating a Groq API key and storing it in a .env file?",
+  "evidence": [],
+  "pages": [],
+  "answer": "Not in the document; the paper gives no Groq setup procedure."
+ },
+ {
+  "id": "rag-41",
+  "type": "unanswerable",
+  "question": "What GPU hardware and training budget did the authors use to train their own RAG model?",
+  "evidence": [],
+  "pages": [],
+  "answer": "Not in the document; the paper is a survey and does not train a model."
+ }
+]
